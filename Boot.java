@@ -18,6 +18,7 @@ public class Boot
         setPlaetze(neuPlaetze);
         setMotorisiert(neuMotorisiert);
         getHafen();
+        getBootname();
     
     }
     
@@ -44,7 +45,7 @@ public class Boot
     public boolean getMotorisiert(){
         return motorisiert;
     }
-    public String getHafen(){
+    public int getHafen(){
         // first we get the indexnumber of that space. 
         int position = name.indexOf(" ");
         // der obere Teil findet die letzte position von dem ersten Teil der Eigenschlaft. 
@@ -52,6 +53,17 @@ public class Boot
         // hiermit wird der Name in einer Variabel hinzugefüt. 
         System.out.println("getHafen Methode: " +name2);
         // der Name wird ausgegeben. 
-        return name.substring(0, position);
+        return position;
+    }
+    
+    // jetzt erstelle ich die getBootname
+    public void getBootname()
+    {
+        String name2;
+        name2 = name.substring(getHafen()+1, name.length());
+        // from the first space +1, that we cut the space, we count the beginn and we take as the
+        // the last position we take the length of our string. 
+        System.out.println("getBoot Method: "+name2);
+
     }
 }
