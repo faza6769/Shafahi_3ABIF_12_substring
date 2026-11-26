@@ -2,8 +2,8 @@
 /**
  * Write a description of class Boot here.
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author fahim shafahi
+ * @version 0.0.0
  */
 public class Boot
 {
@@ -11,6 +11,15 @@ public class Boot
     private int plaetze;
     private boolean motorisiert;
     // Attributes defined 
+    
+    
+    public Boot(String neuName, int neuPlaetze, boolean neuMotorisiert){
+        setName(neuName);
+        setPlaetze(neuPlaetze);
+        setMotorisiert(neuMotorisiert);
+        getHafen();
+    
+    }
     
     public void setName(String neuName){
         name = neuName;
@@ -34,5 +43,15 @@ public class Boot
     }
     public boolean getMotorisiert(){
         return motorisiert;
+    }
+    public String getHafen(){
+        // first we get the indexnumber of that space. 
+        int position = name.indexOf(" ");
+        // der obere Teil findet die letzte position von dem ersten Teil der Eigenschlaft. 
+        String name2 = name.substring(0, position);
+        // hiermit wird der Name in einer Variabel hinzugefüt. 
+        System.out.println("getHafen Methode: " +name2);
+        // der Name wird ausgegeben. 
+        return name.substring(0, position);
     }
 }
