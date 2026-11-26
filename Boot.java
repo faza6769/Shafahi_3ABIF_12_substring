@@ -23,4 +23,16 @@ public class Boot
     public void setMotorisiert (boolean neuMotorisiert){
         motorisiert = neuMotorisiert;
     }
+    
+    // jetzt erstellen wir getter methoden
+    
+    public String getName(){
+        return name;
+    }
+    public int getPlaetze(){
+        return plaetze;
+    }
+    public boolean getMotorisiert(){
+        return motorisiert;
+    }
 }
